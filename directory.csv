@@ -1,0 +1,12 @@
+Category,Route,Who qualifies,Placement and destination,Observed rel,Source URL,Example URL,Reviewed
+Project pages,GitHub repository,GitHub account with a real project,About website → vite.dev,nofollow,https://github.com/new,https://github.com/vitejs/vite,2026-12-29
+Project pages,GitHub organization,Organization owner on a free plan,Profile website → vite.dev,nofollow,https://github.com/organizations/plan,https://github.com/vitejs,2026-12-29
+Project pages,Hugging Face,Account maintaining a public organization,Organization content → cloud.google.com/blog,nofollow,https://huggingface.co/organizations/new,https://huggingface.co/google,2026-12-29
+Package registries,RubyGems,RubyGems publisher with a gem,Homepage → rubyonrails.org,nofollow,https://guides.rubygems.org/specification-reference/,https://rubygems.org/gems/rails,2026-12-29
+Package registries,Packagist,Signed-in maintainer of a Composer package,Project site → laravel.com,nofollow noindex ugc,https://packagist.org/packages/submit,https://packagist.org/packages/laravel/framework,2026-12-29
+Package registries,NuGet,NuGet account with a .NET package,Project link → newtonsoft.com/json,nofollow,https://learn.microsoft.com/en-us/nuget/nuget-org/publish-a-package,https://www.nuget.org/packages/Newtonsoft.Json,2026-12-29
+Package registries,Homebrew,GitHub contributor with an eligible formula. Review required.,Formula homepage → ffmpeg.org,nofollow,https://docs.brew.sh/Acceptable-Formulae,https://formulae.brew.sh/formula/ffmpeg,2026-12-29
+Extensions,VS Code publisher,Publisher meeting domain verification requirements,Verified domain → prettier.io,None observed,https://code.visualstudio.com/api/working-with-extensions/publishing-extension,https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode,2026-12-29
+Extensions,VS Code description,Publisher of a working extension,README → prettier.io,nofollow,https://code.visualstudio.com/api/working-with-extensions/publishing-extension,https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode,2026-12-29
+Extensions,WordPress plugin,WordPress.org account and approved plugin,Description → yoast.com/seo-blog,nofollow ugc,https://wordpress.org/plugins/developers/add/,https://wordpress.org/plugins/wordpress-seo/,2026-12-29
+Editorial review,Docker Official Images,Maintainers willing to meet official image review and maintenance requirements,Official image docs → nginx.org/en/docs,None observed,https://docs.docker.com/docker-hub/repos/manage/trusted-content/official-images/,https://hub.docker.com/_/nginx,2026-12-29
